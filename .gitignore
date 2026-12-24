@@ -1,0 +1,15 @@
+# Python virtual environment
+.venv/
+
+# Python caches & compiled files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Jupyter & testing caches
+.ipynb_checkpoints/
+.pytest_cache/
+
+# OS & editor lock/temp files
+.~lock.*
+.DS_Store
