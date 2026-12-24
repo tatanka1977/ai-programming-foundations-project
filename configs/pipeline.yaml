@@ -1,0 +1,45 @@
+project:
+  name: "ai-programming-foundations-project"
+  dataset: "Titanic - Machine Learning from Disaster"
+  seed: 28
+
+data:
+  train_path: "train.csv"
+  test_path: "test.csv"
+  active_split: "train"
+  target_col: "Survived"
+  id_col: "PassengerId"
+  text_cols:
+    - Name
+    - Sex
+    - Embarked
+    - Ticket
+    - Cabin
+  num_cols:
+    - Age
+    - SibSp
+    - Parch
+    - Fare
+  categorical_cols:
+    - Pclass
+    - Sex
+    - Embarked
+
+cleaning:
+  drop_duplicates: true
+  missing_flag_suffix: "_missing"
+  numeric_imputation: "median"
+  clip_quantile: 0.99
+  drop_high_missing_cols:
+    - Cabin
+
+eda:
+  group_cols:
+    - Sex
+    - Pclass
+    - Embarked
+  correlation_method: "pearson"
+
+outputs:
+  figures_dir: "reports/figures"
+  tables_dir: "reports/tables"
