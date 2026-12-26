@@ -1,0 +1,13 @@
+column,dtype,missing_count,missing_pct,n_unique,exceeds_missing_threshold,pct_above_clip_quantile,sample_values
+Cabin,str,687,77.1,147,True,,"C85, C123, E46"
+Age,float64,177,19.87,88,False,1.12,"22.0, 38.0, 26.0"
+Embarked,str,2,0.22,3,False,,"S, C, Q"
+Fare,float64,0,0.0,248,False,1.01,"7.25, 71.2833, 7.925"
+Name,str,0,0.0,891,False,,"Braund, Mr. Owen Harris, Cumings, Mrs. John Bradley (Florence Briggs Thayer), Heikkinen, Miss. Laina"
+Parch,int64,0,0.0,7,False,0.67,"0, 1, 2"
+PassengerId,int64,0,0.0,891,False,1.01,"1, 2, 3"
+Pclass,int64,0,0.0,3,False,0.0,"3, 1, 2"
+Sex,str,0,0.0,2,False,,"male, female"
+SibSp,int64,0,0.0,7,False,0.79,"1, 0, 3"
+Survived,int64,0,0.0,2,False,0.0,"0, 1"
+Ticket,str,0,0.0,681,False,,"A/5 21171, PC 17599, STON/O2. 3101282"
