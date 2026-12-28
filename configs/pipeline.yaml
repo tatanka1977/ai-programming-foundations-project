@@ -30,30 +30,13 @@ cleaning:
   missing_flag_suffix: "_missing"
   numeric_imputation: "median"
   clip_quantile: 0.99
-  high_missing_threshold : 0.5
+  high_missing_threshold: 0.5
   drop_high_missing_cols:
     - Cabin
 
-features:
-  one_hot_cols:
-    - Embarked
-    - Pclass
-  drop_first: true
-
 eda:
-  group_cols:
-    - Sex
-    - Pclass
-    - Embarked
   correlation_method: "pearson"
 
 outputs:
   figures_dir: "reports/figures"
   tables_dir: "reports/tables"
-
-validation:
-  split_method: "stratified"
-  val_size: 0.2
-  cv_folds: 5
-  shuffle: true
-  embed_preprocessing_in_cv: true
